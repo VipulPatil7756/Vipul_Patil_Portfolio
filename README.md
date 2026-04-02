@@ -2,7 +2,7 @@
 
 A modern, responsive personal portfolio built with **Angular 20** showcasing 4 years of frontend development experience.
 
-**Live:** [vipul-patil.netlify.app](https://vipul-patil.netlify.app)
+**Live:** [vipul-patil.netlify.app](https://vipul-patil-portfolio.netlify.app)
 
 ---
 
@@ -52,7 +52,7 @@ A modern, responsive personal portfolio built with **Angular 20** showcasing 4 y
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 20+
 - npm 9+
 - Angular CLI 20: `npm install -g @angular/cli`
 
